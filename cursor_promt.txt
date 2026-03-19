@@ -1,0 +1,14 @@
+You are an AI coding assistant. I want to build a **Cross-Device Retrieval-Augmented Generation (RAG) Chatbot with Knowledge Graph Reasoning**. Please generate a complete Python project scaffold that includes:
+
+1. **Environment setup**: virtual environment, dependencies installation including PyTorch, Transformers, Sentence-Transformers, FAISS, RDFLib, OpenVINO, Streamlit/Gradio.
+2. **Document preprocessing**: load multi-format documents (PDF, CSV, DOCX), extract text, clean, and store in a list.
+3. **Vector embeddings and FAISS index**: convert documents to embeddings using Sentence-Transformers and build FAISS index for similarity search.
+4. **Knowledge graph setup**: use RDFLib to extract entities and relations from documents and create a queryable KG.
+5. **RAG pipeline**: integrate LLaMA or GPT-style model for text generation, combine retrieved document text and KG reasoning as context for the model.
+6. **ONNX and OpenVINO optimization**: convert the LLM to ONNX and IR format, apply quantization (int4/int8), and demonstrate inference on CPU/GPU/NPU.
+7. **Performance benchmarking**: measure latency, throughput, and memory usage across devices.
+8. **Web demo**: Streamlit or Gradio app that allows user to upload documents and ask questions.
+9. **Project structure**: include folders for docs, scripts, models, and outputs, and placeholder README instructions.
+10. **Optional**: Dockerfile and instructions for running multi-device inference.
+
+Generate **fully commented Python code** for all steps, ready to run. Use placeholder paths and models that are publicly available. Make sure it is modular, with functions for preprocessing, embedding, KG creation, RAG inference, and benchmarking. Also provide **example queries and demo snippets**.
